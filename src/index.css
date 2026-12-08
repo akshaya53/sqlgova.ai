@@ -1,0 +1,149 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Sora", sans-serif;
+  --font-headline: "Sora", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+  --font-label: "DM Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-surface: var(--surface);
+  --color-surface-lowest: var(--surface-lowest);
+  --color-surface-low: var(--surface-low);
+  --color-surface-container: var(--surface-container);
+  --color-surface-high: var(--surface-high);
+  --color-surface-highest: var(--surface-highest);
+  --color-on-surface: var(--on-surface);
+  --color-on-surface-variant: var(--on-surface-variant);
+  --color-outline: var(--outline);
+  --color-outline-variant: var(--outline-variant);
+
+  --color-primary: var(--primary);
+  --color-on-primary: var(--on-primary);
+  --color-primary-container: var(--primary-container);
+  --color-on-primary-container: var(--on-primary-container);
+
+  --color-secondary: var(--secondary);
+  --color-on-secondary: var(--on-secondary);
+  --color-secondary-container: var(--secondary-container);
+  --color-on-secondary-container: var(--on-secondary-container);
+
+  --color-tertiary: var(--tertiary);
+  --color-on-tertiary: var(--on-tertiary);
+
+  --color-error: var(--error);
+  --color-error-container: var(--error-container);
+  --color-on-error-container: var(--on-error-container);
+
+  --color-success: var(--success);
+  --color-success-container: var(--success-container);
+  --color-on-success-container: var(--on-success-container);
+
+  --color-warning: var(--warning);
+  --color-warning-container: var(--warning-container);
+  --color-on-warning-container: var(--on-warning-container);
+}
+
+:root {
+  --surface: #FAF8FF;
+  --surface-lowest: #FFFFFF;
+  --surface-low: #F2F3FF;
+  --surface-container: #EBEDFC;
+  --surface-high: #E5E7F6;
+  --surface-highest: #DFE2F1;
+  --on-surface: #171B26;
+  --on-surface-variant: #424754;
+  --outline: #727785;
+  --outline-variant: #C2C6D6;
+
+  --primary: #0058BE;
+  --on-primary: #FFFFFF;
+  --primary-container: #2170E4;
+  --on-primary-container: #FEFCFF;
+
+  --secondary: #6B38D4;
+  --on-secondary: #FFFFFF;
+  --secondary-container: #8455EF;
+  --on-secondary-container: #FFFBFF;
+
+  --tertiary: #006577;
+  --on-tertiary: #FFFFFF;
+
+  --error: #BA1A1A;
+  --error-container: #FFDAD6;
+  --on-error-container: #93000A;
+
+  --success: #0F9D6B;
+  --success-container: #D1FAE5;
+  --on-success-container: #064E3B;
+
+  --warning: #B45309;
+  --warning-container: #FEF3C7;
+  --on-warning-container: #78350F;
+}
+
+.dark {
+  --surface: #0F131D;
+  --surface-lowest: #0A0E18;
+  --surface-low: #171B26;
+  --surface-container: #1C1F2A;
+  --surface-high: #262A35;
+  --surface-highest: #313540;
+  --on-surface: #DFE2F1;
+  --on-surface-variant: #C2C6D6;
+  --outline: #8C909F;
+  --outline-variant: #424754;
+
+  --primary: #ADC6FF;
+  --on-primary: #002E6A;
+  --primary-container: #4D8EFF;
+  --on-primary-container: #001C46;
+
+  --secondary: #D0BCFF;
+  --on-secondary: #3C0091;
+  --secondary-container: #571BC1;
+  --on-secondary-container: #C4ABFF;
+
+  --tertiary: #4CD7F6;
+  --on-tertiary: #003640;
+
+  --error: #FFB4AB;
+  --error-container: #93000A;
+  --on-error-container: #FFDAD6;
+
+  --success: #34D399;
+  --success-container: #064E3B;
+  --on-success-container: #A7F3D0;
+
+  --warning: #FBBF24;
+  --warning-container: #78350F;
+  --on-warning-container: #FDE68A;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  user-select: none;
+}
+
+body {
+  background-color: var(--surface);
+  color: var(--on-surface);
+  font-family: var(--font-body);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

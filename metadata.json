@@ -1,0 +1,6 @@
+{
+  "name": "SQL Agent",
+  "description": "Intelligent natural language to SQL assistant with live schema exploration, query analytics, and database management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
